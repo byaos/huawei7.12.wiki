@@ -4,4 +4,7 @@ C++11标准引入了一个新特性：defaulted函数。程序员只需在函数
 * defaulted函数特性仅适用于类的特殊成员函数，且该特殊成员函数没有默认参数。
 * defaulted函数既可以在类体里(inline)定义，也可以在类体外(out-of-line)定义。
 
-C++11 中，可在想要 “禁止使用” 的特殊成员函数声明后加 “= delete”，而需要保留的加 “= default” 或者不采取操作
+C++11 中，可在想要 “禁止使用” 的特殊成员函数声明后加 “= delete”（当然也可以声明为私有函数或者保护函数），而需要保留的加 "= default" 或者不采取操作
+
+https://blog.csdn.net/u014465639/article/details/72896930
+https://blog.csdn.net/sinat_36053757/article/details/78924662
